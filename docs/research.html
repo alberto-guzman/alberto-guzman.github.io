@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Peer-reviewed articles, papers under review, book chapters, and conference proceedings by Alberto Guzman-Alvarez.">
 
 <title>Research – Alberto Guzman-Alvarez, Ph.D.</title>
 <style>
@@ -36,6 +37,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -48,9 +52,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fa210118e7ac6f1274e63429912059dc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a2867250171f15f2e712daf07788003b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-fa210118e7ac6f1274e63429912059dc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e2b4f9f4f9d9d2089dc1d7591170b571.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d3bda1152c117c851fa5d7fca1f15fbf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e2b4f9f4f9d9d2089dc1d7591170b571.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,9 +82,139 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-articles .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-type','listing-year','listing-authors','listing-title','listing-venue','listing-doi',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] }],
+      
+      searchColumns: ["listing-type","listing-year","listing-authors","listing-title","listing-venue","listing-doi"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-articles'] = new List('listing-articles', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-under-review .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-type','listing-year','listing-authors','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] }],
+      
+      searchColumns: ["listing-type","listing-year","listing-authors","listing-title"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-under-review'] = new List('listing-under-review', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-chapters .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-type','listing-year','listing-authors','listing-title','listing-venue',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] }],
+      
+      searchColumns: ["listing-type","listing-year","listing-authors","listing-title","listing-venue"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-chapters'] = new List('listing-chapters', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-proceedings .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-type','listing-year','listing-authors','listing-title','listing-venue',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] }],
+      
+      searchColumns: ["listing-type","listing-year","listing-authors","listing-title","listing-venue"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-proceedings'] = new List('listing-proceedings', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Research – Alberto Guzman-Alvarez, Ph.D.">
+<meta property="og:description" content="Peer-reviewed articles, papers under review, book chapters, and conference proceedings by Alberto Guzman-Alvarez.">
+<meta property="og:image" content="https://alberto-guzman.github.io/headshot.jpeg">
+<meta property="og:site_name" content="Alberto Guzman-Alvarez, Ph.D.">
+<meta property="og:image:alt" content="Portrait of Alberto Guzman-Alvarez">
+<meta property="og:image:height" content="800">
+<meta property="og:image:width" content="600">
+<meta name="twitter:title" content="Research – Alberto Guzman-Alvarez, Ph.D.">
+<meta name="twitter:description" content="Peer-reviewed articles, papers under review, book chapters, and conference proceedings by Alberto Guzman-Alvarez.">
+<meta name="twitter:image" content="https://alberto-guzman.github.io/headshot.jpeg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image:alt" content="Portrait of Alberto Guzman-Alvarez">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -330,6 +464,11 @@ ul.task-list li input[type="checkbox"] {
 <h1 class="title">Research</h1>
 </div>
 
+<div>
+  <div class="description">
+    Peer-reviewed articles, papers under review, book chapters, and conference proceedings by Alberto Guzman-Alvarez.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -347,34 +486,116 @@ ul.task-list li input[type="checkbox"] {
 <div class="pubs">
 <section id="peer-reviewed-articles" class="level2">
 <h2 class="anchored" data-anchor-id="peer-reviewed-articles">Peer-Reviewed Articles</h2>
-<p>Cuellar, M., Koren, E., Guzman-Alvarez, A., &amp; Garcia, G. (2023). Validating the Multicultural Teaching Competency Scale in Higher Education: Testing Factor Structure among Faculty at Hispanic-Serving Institutions. <em>College Teaching, 72</em>(4), 331–338. <a href="https://doi.org/10.1080/87567555.2023.2205628" class="uri">https://doi.org/10.1080/87567555.2023.2205628</a></p>
-<p>Guzman-Alvarez, A., Qin, X., &amp; Scott, P. (2022). Deep Neural Networks for Propensity Score Estimation. <em>Multivariate Behavioral Research, 57</em>(1), 164–165. (Abstract). <a href="https://doi.org/10.1080/00273171.2021.2011695" class="uri">https://doi.org/10.1080/00273171.2021.2011695</a></p>
-<p>Qin, X., Wormington, S., Guzman-Alvarez, A., &amp; Wang, M.-T. (2021). Why does a growth mindset intervention impact achievement differently across secondary schools? Unpacking the causal mediation mechanism from a national multisite randomized experiment. <em>Journal of Research on Educational Effectiveness, 14</em>(3), 617–644. <a href="https://doi.org/10.1080/19345747.2021.1894520" class="uri">https://doi.org/10.1080/19345747.2021.1894520</a></p>
-<p>Guzman-Alvarez, A., &amp; Page, L. C. (2021). Disproportionate Burden: Estimating the Cost of FAFSA Verification for Public Colleges and Universities. <em>Educational Evaluation and Policy Analysis, 43</em>(3), 545–551. <a href="https://doi.org/10.3102/01623737211001420" class="uri">https://doi.org/10.3102/01623737211001420</a></p>
-<p>Garcia, G., &amp; Guzman-Alvarez, A. (2021). Descriptive Analysis of Graduate Enrollment Trends at Hispanic Serving Institutions (HSIs): 2005-2015. <em>Journal of Hispanic Higher Education, 20</em>(2), 196–212. <a href="https://doi.org/10.1177/1538192719835681" class="uri">https://doi.org/10.1177/1538192719835681</a></p>
-<p>Becker, E., Easlon, E., Potter, S., Guzman-Alvarez, A., Spear, J., Facciotti, M., Igo, M., Singer, M., &amp; Pagliarulo, C. (2017). The Effects of Practice-Based Training on Graduate Teaching Assistants’ Classroom Practices. <em>CBE Life Sciences Education, 16</em>(4), ar58. <a href="https://doi.org/10.1187/cbe.16-05-0162" class="uri">https://doi.org/10.1187/cbe.16-05-0162</a></p>
-<p>Allen, G., Guzman-Alvarez, A., Falk Smith, A., Gamage, A., Molinaro, M., &amp; Larsen, D. (2015). Evaluating the Effectiveness of the Open-Access ChemWiki Resource as a Replacement for Traditional General Chemistry Textbooks. <em>Chemistry Education Research and Practice, 16</em>(4), 939–948. <a href="https://doi.org/10.1039/C5RP00084J" class="uri">https://doi.org/10.1039/C5RP00084J</a></p>
-<p>Allen, G., Guzman-Alvarez, A., Molinaro, M., &amp; Larsen, D. (2015). Assessing the Impact and Efficacy of the Open-Access ChemWiki Textbook Project. <em>Educause Learning Initiative Brief</em>, 1–8.</p>
-<p>Falk Smith, A., Molinaro, M., Lee, A., &amp; Guzman-Alvarez, A. (2014). Thinking with Data: Students Use Authentic Data to Form Evidence-Based Conclusions and Think like a Scientist. <em>The Science Teacher, 81</em>(8), 58–63.</p>
+<div id="listing-articles" class="quarto-listing quarto-listing-container-custom">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-articles-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-articles'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-year-sort" data-direction="asc">
+        Year (Low to High)
+      </option>
+      <option value="listing-year-sort" data-direction="desc">
+        Year (High to Low)
+      </option>
+      <option value="listing-title" data-direction="asc">
+        Title
+      </option>
+    </select>
+  </div>
+</div>
+<div class="list pub-list">
+
+<div class="pub-item" data-index="0" data-listing-year-sort="2023">
+<p>Cuellar, M., Koren, E., Guzman-Alvarez, A., &amp; Garcia, G. (<span class="listing-year">2023</span>). <span class="listing-title">Validating the Multicultural Teaching Competency Scale in Higher Education: Testing Factor Structure among Faculty at Hispanic-Serving Institutions</span>. <em>College Teaching, 72</em>(4), 331–338. <a href="https://doi.org/10.1080/87567555.2023.2205628" class="uri">https://doi.org/10.1080/87567555.2023.2205628</a></p>
+</div>
+
+<div class="pub-item" data-index="1" data-listing-year-sort="2022">
+<p>Guzman-Alvarez, A., Qin, X., &amp; Scott, P. (<span class="listing-year">2022</span>). <span class="listing-title">Deep Neural Networks for Propensity Score Estimation</span>. <em>Multivariate Behavioral Research, 57</em>(1), 164–165. (Abstract). <a href="https://doi.org/10.1080/00273171.2021.2011695" class="uri">https://doi.org/10.1080/00273171.2021.2011695</a></p>
+</div>
+
+<div class="pub-item" data-index="2" data-listing-year-sort="2021">
+<p>Qin, X., Wormington, S., Guzman-Alvarez, A., &amp; Wang, M.-T. (<span class="listing-year">2021</span>). <span class="listing-title">Why does a growth mindset intervention impact achievement differently across secondary schools? Unpacking the causal mediation mechanism from a national multisite randomized experiment</span>. <em>Journal of Research on Educational Effectiveness, 14</em>(3), 617–644. <a href="https://doi.org/10.1080/19345747.2021.1894520" class="uri">https://doi.org/10.1080/19345747.2021.1894520</a></p>
+</div>
+
+<div class="pub-item" data-index="3" data-listing-year-sort="2021">
+<p>Guzman-Alvarez, A., &amp; Page, L. C. (<span class="listing-year">2021</span>). <span class="listing-title">Disproportionate Burden: Estimating the Cost of FAFSA Verification for Public Colleges and Universities</span>. <em>Educational Evaluation and Policy Analysis, 43</em>(3), 545–551. <a href="https://doi.org/10.3102/01623737211001420" class="uri">https://doi.org/10.3102/01623737211001420</a></p>
+</div>
+
+<div class="pub-item" data-index="4" data-listing-year-sort="2021">
+<p>Garcia, G., &amp; Guzman-Alvarez, A. (<span class="listing-year">2021</span>). <span class="listing-title">Descriptive Analysis of Graduate Enrollment Trends at Hispanic Serving Institutions (HSIs): 2005-2015</span>. <em>Journal of Hispanic Higher Education, 20</em>(2), 196–212. <a href="https://doi.org/10.1177/1538192719835681" class="uri">https://doi.org/10.1177/1538192719835681</a></p>
+</div>
+
+<div class="pub-item" data-index="5" data-listing-year-sort="2017">
+<p>Becker, E., Easlon, E., Potter, S., Guzman-Alvarez, A., Spear, J., Facciotti, M., Igo, M., Singer, M., &amp; Pagliarulo, C. (<span class="listing-year">2017</span>). <span class="listing-title">The Effects of Practice-Based Training on Graduate Teaching Assistants’ Classroom Practices</span>. <em>CBE Life Sciences Education, 16</em>(4), ar58. <a href="https://doi.org/10.1187/cbe.16-05-0162" class="uri">https://doi.org/10.1187/cbe.16-05-0162</a></p>
+</div>
+
+<div class="pub-item" data-index="6" data-listing-year-sort="2015">
+<p>Allen, G., Guzman-Alvarez, A., Falk Smith, A., Gamage, A., Molinaro, M., &amp; Larsen, D. (<span class="listing-year">2015</span>). <span class="listing-title">Evaluating the Effectiveness of the Open-Access ChemWiki Resource as a Replacement for Traditional General Chemistry Textbooks</span>. <em>Chemistry Education Research and Practice, 16</em>(4), 939–948. <a href="https://doi.org/10.1039/C5RP00084J" class="uri">https://doi.org/10.1039/C5RP00084J</a></p>
+</div>
+
+<div class="pub-item" data-index="7" data-listing-year-sort="2015">
+<p>Allen, G., Guzman-Alvarez, A., Molinaro, M., &amp; Larsen, D. (<span class="listing-year">2015</span>). <span class="listing-title">Assessing the Impact and Efficacy of the Open-Access ChemWiki Textbook Project</span>. <em>Educause Learning Initiative Brief</em>, 1–8.</p>
+</div>
+
+<div class="pub-item" data-index="8" data-listing-year-sort="2014">
+<p>Falk Smith, A., Molinaro, M., Lee, A., &amp; Guzman-Alvarez, A. (<span class="listing-year">2014</span>). <span class="listing-title">Thinking with Data: Students Use Authentic Data to Form Evidence-Based Conclusions and Think like a Scientist</span>. <em>The Science Teacher, 81</em>(8), 58–63.</p>
+</div>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
 <section id="under-review" class="level2">
 <h2 class="anchored" data-anchor-id="under-review">Under Review</h2>
-<p>LiCalsi, C., Guzman-Alvarez, A., Bowdon, J., &amp; Davis, E. (2025). Text4College: Impacts of two-way text message nudges on community college enrollment and persistence.</p>
-<p>Davis, E., LiCalsi, C., Bowdon, J., &amp; Guzman-Alvarez, A. (2025). Implementation of Text4College: Lessons learned from a two-way text message program to reduce summer melt among college intending high school graduates.</p>
+<div id="listing-under-review" class="quarto-listing quarto-listing-container-custom">
+<div class="list pub-list">
+
+<div class="pub-item" data-index="0" data-listing-year-sort="2025">
+<p>LiCalsi, C., Guzman-Alvarez, A., Bowdon, J., &amp; Davis, E. (<span class="listing-year">2025</span>). <span class="listing-title">Text4College: Impacts of two-way text message nudges on community college enrollment and persistence</span>.</p>
+</div>
+
+<div class="pub-item" data-index="1" data-listing-year-sort="2025">
+<p>Davis, E., LiCalsi, C., Bowdon, J., &amp; Guzman-Alvarez, A. (<span class="listing-year">2025</span>). <span class="listing-title">Implementation of Text4College: Lessons learned from a two-way text message program to reduce summer melt among college intending high school graduates</span>.</p>
+</div>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
 <section id="book-chapters" class="level2">
 <h2 class="anchored" data-anchor-id="book-chapters">Book Chapters</h2>
-<p>Dockter, D., Uvarov, C., Guzman-Alvarez, A., &amp; Molinaro, M. (2017). Improving Preparation and Persistence in Undergraduate STEM: Why an Online Summer Preparatory Chemistry Course Makes Sense. In <em>Online Approaches to Chemical Education</em> (pp.&nbsp;7–33). American Chemical Society.</p>
+<div id="listing-chapters" class="quarto-listing quarto-listing-container-custom">
+<div class="list pub-list">
+
+<div class="pub-item" data-index="0" data-listing-year-sort="2017">
+<p>Dockter, D., Uvarov, C., Guzman-Alvarez, A., &amp; Molinaro, M. (<span class="listing-year">2017</span>). <span class="listing-title">Improving Preparation and Persistence in Undergraduate STEM: Why an Online Summer Preparatory Chemistry Course Makes Sense</span>. In <em>Online Approaches to Chemical Education</em> (pp.&nbsp;7–33). American Chemical Society.</p>
+</div>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
 <section id="refereed-conference-proceedings" class="level2">
 <h2 class="anchored" data-anchor-id="refereed-conference-proceedings">Refereed Conference Proceedings</h2>
-<p>Molinaro, M., Steinwachs, M., Li, Q., &amp; Guzman-Alvarez, A. (2017). Promoting Instructor and Department Actions via Simple, Actionable Tools and Analyses. In <em>Companion Proceedings of the 1st Learning Analytics for Curriculum and Program Quality Improvement Workshop</em> (PCLA@LAK ’16).</p>
+<div id="listing-proceedings" class="quarto-listing quarto-listing-container-custom">
+<div class="list pub-list">
+
+<div class="pub-item" data-index="0" data-listing-year-sort="2017">
+<p>Molinaro, M., Steinwachs, M., Li, Q., &amp; Guzman-Alvarez, A. (<span class="listing-year">2017</span>). <span class="listing-title">Promoting Instructor and Department Actions via Simple, Actionable Tools and Analyses</span>. In <em>Companion Proceedings of the 1st Learning Analytics for Curriculum and Program Quality Improvement Workshop</em> (PCLA@LAK ’16).</p>
+</div>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
 </div>
 
 
 
-</main> <!-- /main -->
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -496,7 +717,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/alberto-guzman\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -903,13 +1124,38 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
-    <div class="nav-footer-center">
 <p>© Alberto Guzman-Alvarez</p>
-</div>
-    <div class="nav-footer-right">
+</div>   
+    <div class="nav-footer-center">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:aguzman-alvarez@air.org">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=Dn8zHVIAAAAJ&amp;hl=en">
+      <i class="bi bi-google" role="img" aria-label="Google Scholar">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/alberto-guzman-alvarez-ph-d-99239a5a/">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/alberto-guzman">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>

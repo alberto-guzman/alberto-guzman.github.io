@@ -1,6 +1,7 @@
 ---
 title: "Alberto Guzman-Alvarez, Ph.D."
 subtitle: "Senior Research Data Scientist, American Institutes for Research"
+description: "Alberto Guzman-Alvarez is a Senior Research Data Scientist at the American Institutes for Research. He studies college access and applies causal inference and machine learning methods to evaluate education policies."
 page-layout: full
 image: headshot.jpeg
 about:

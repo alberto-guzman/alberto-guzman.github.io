@@ -187,3 +187,18 @@ div.quarto-about-trestles .about-entity .subtitle {
     border-right: none;
   }
 }
+
+// The page description is for search engines and link previews only
+#title-block-header .description {
+  display: none;
+}
+
+// Publication lists built from publications.yml
+.pub-list .pub-item p {
+  margin-bottom: 0.95rem;
+}
+
+.quarto-listing-sort {
+  font-size: 0.9rem;
+}
+

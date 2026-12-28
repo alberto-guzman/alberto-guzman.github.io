@@ -7,6 +7,15 @@ project:
 
 website:
   title: "Alberto Guzman-Alvarez, Ph.D."
+  site-url: https://alberto-guzman.github.io
+  description: "Alberto Guzman-Alvarez is a Senior Research Data Scientist at the American Institutes for Research. He studies college access and applies causal inference and machine learning methods to evaluate education policies."
+  favicon: favicon.png
+  image: headshot.jpeg
+  image-alt: "Portrait of Alberto Guzman-Alvarez"
+  open-graph: true
+  twitter-card:
+    card-style: summary
+  back-to-top-navigation: true
   navbar:
     background: primary
     left:
@@ -22,7 +31,20 @@ website:
         href: https://github.com/alberto-guzman
 
   page-footer:
-    center: "© Alberto Guzman-Alvarez"
+    left: "© Alberto Guzman-Alvarez"
+    right:
+      - icon: envelope
+        href: mailto:aguzman-alvarez@air.org
+        aria-label: Email
+      - icon: google
+        href: "https://scholar.google.com/citations?user=Dn8zHVIAAAAJ&hl=en"
+        aria-label: Google Scholar
+      - icon: linkedin
+        href: https://www.linkedin.com/in/alberto-guzman-alvarez-ph-d-99239a5a/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/alberto-guzman
+        aria-label: GitHub
 
 format:
   html:

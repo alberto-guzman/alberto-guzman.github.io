@@ -1,5 +1,6 @@
 ---
 title: "Media"
+description: "Op-eds by Alberto Guzman-Alvarez and news coverage of his research."
 ---
 
 ::: {.pubs}

@@ -1,41 +1,72 @@
 ---
 title: "Research"
+description: "Peer-reviewed articles, papers under review, book chapters, and conference proceedings by Alberto Guzman-Alvarez."
+listing:
+  - id: articles
+    contents: publications.yml
+    template: _publications.ejs.md
+    include:
+      type: article
+    sort: "year desc"
+    sort-ui: [year, title]
+    filter-ui: false
+    field-types:
+      year: number
+    field-display-names:
+      year: "Year"
+      title: "Title"
+  - id: under-review
+    contents: publications.yml
+    template: _publications.ejs.md
+    include:
+      type: under-review
+    sort: "year desc"
+    sort-ui: false
+    filter-ui: false
+    field-types:
+      year: number
+  - id: chapters
+    contents: publications.yml
+    template: _publications.ejs.md
+    include:
+      type: chapter
+    sort: "year desc"
+    sort-ui: false
+    filter-ui: false
+    field-types:
+      year: number
+  - id: proceedings
+    contents: publications.yml
+    template: _publications.ejs.md
+    include:
+      type: proceedings
+    sort: "year desc"
+    sort-ui: false
+    filter-ui: false
+    field-types:
+      year: number
 ---
 
 ::: {.pubs}
 
 ## Peer-Reviewed Articles
 
-Cuellar, M., Koren, E., Guzman-Alvarez, A., & Garcia, G. (2023). Validating the Multicultural Teaching Competency Scale in Higher Education: Testing Factor Structure among Faculty at Hispanic-Serving Institutions. *College Teaching, 72*(4), 331--338. <https://doi.org/10.1080/87567555.2023.2205628>
-
-Guzman-Alvarez, A., Qin, X., & Scott, P. (2022). Deep Neural Networks for Propensity Score Estimation. *Multivariate Behavioral Research, 57*(1), 164--165. (Abstract). <https://doi.org/10.1080/00273171.2021.2011695>
-
-Qin, X., Wormington, S., Guzman-Alvarez, A., & Wang, M.-T. (2021). Why does a growth mindset intervention impact achievement differently across secondary schools? Unpacking the causal mediation mechanism from a national multisite randomized experiment. *Journal of Research on Educational Effectiveness, 14*(3), 617--644. <https://doi.org/10.1080/19345747.2021.1894520>
-
-Guzman-Alvarez, A., & Page, L. C. (2021). Disproportionate Burden: Estimating the Cost of FAFSA Verification for Public Colleges and Universities. *Educational Evaluation and Policy Analysis, 43*(3), 545--551. <https://doi.org/10.3102/01623737211001420>
-
-Garcia, G., & Guzman-Alvarez, A. (2021). Descriptive Analysis of Graduate Enrollment Trends at Hispanic Serving Institutions (HSIs): 2005-2015. *Journal of Hispanic Higher Education, 20*(2), 196--212. <https://doi.org/10.1177/1538192719835681>
-
-Becker, E., Easlon, E., Potter, S., Guzman-Alvarez, A., Spear, J., Facciotti, M., Igo, M., Singer, M., & Pagliarulo, C. (2017). The Effects of Practice-Based Training on Graduate Teaching Assistants' Classroom Practices. *CBE Life Sciences Education, 16*(4), ar58. <https://doi.org/10.1187/cbe.16-05-0162>
-
-Allen, G., Guzman-Alvarez, A., Falk Smith, A., Gamage, A., Molinaro, M., & Larsen, D. (2015). Evaluating the Effectiveness of the Open-Access ChemWiki Resource as a Replacement for Traditional General Chemistry Textbooks. *Chemistry Education Research and Practice, 16*(4), 939--948. <https://doi.org/10.1039/C5RP00084J>
-
-Allen, G., Guzman-Alvarez, A., Molinaro, M., & Larsen, D. (2015). Assessing the Impact and Efficacy of the Open-Access ChemWiki Textbook Project. *Educause Learning Initiative Brief*, 1--8.
-
-Falk Smith, A., Molinaro, M., Lee, A., & Guzman-Alvarez, A. (2014). Thinking with Data: Students Use Authentic Data to Form Evidence-Based Conclusions and Think like a Scientist. *The Science Teacher, 81*(8), 58--63.
+::: {#articles}
+:::
 
 ## Under Review
 
-LiCalsi, C., Guzman-Alvarez, A., Bowdon, J., & Davis, E. (2025). Text4College: Impacts of two-way text message nudges on community college enrollment and persistence.
-
-Davis, E., LiCalsi, C., Bowdon, J., & Guzman-Alvarez, A. (2025). Implementation of Text4College: Lessons learned from a two-way text message program to reduce summer melt among college intending high school graduates.
+::: {#under-review}
+:::
 
 ## Book Chapters
 
-Dockter, D., Uvarov, C., Guzman-Alvarez, A., & Molinaro, M. (2017). Improving Preparation and Persistence in Undergraduate STEM: Why an Online Summer Preparatory Chemistry Course Makes Sense. In *Online Approaches to Chemical Education* (pp. 7--33). American Chemical Society.
+::: {#chapters}
+:::
 
 ## Refereed Conference Proceedings
 
-Molinaro, M., Steinwachs, M., Li, Q., & Guzman-Alvarez, A. (2017). Promoting Instructor and Department Actions via Simple, Actionable Tools and Analyses. In *Companion Proceedings of the 1st Learning Analytics for Curriculum and Program Quality Improvement Workshop* (PCLA@LAK '16).
+::: {#proceedings}
+:::
 
 :::

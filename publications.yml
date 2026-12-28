@@ -1,0 +1,87 @@
+# One entry per publication. The Research page is built from this file.
+# type:    article, under-review, chapter, or proceedings
+# venue:   everything after the title, in Markdown (asterisks make italics)
+# doi:     optional; the part after https://doi.org/
+
+- type: article
+  year: 2023
+  authors: "Cuellar, M., Koren, E., Guzman-Alvarez, A., & Garcia, G."
+  title: "Validating the Multicultural Teaching Competency Scale in Higher Education: Testing Factor Structure among Faculty at Hispanic-Serving Institutions"
+  venue: "*College Teaching, 72*(4), 331--338."
+  doi: "10.1080/87567555.2023.2205628"
+
+- type: article
+  year: 2022
+  authors: "Guzman-Alvarez, A., Qin, X., & Scott, P."
+  title: "Deep Neural Networks for Propensity Score Estimation"
+  venue: "*Multivariate Behavioral Research, 57*(1), 164--165. (Abstract)."
+  doi: "10.1080/00273171.2021.2011695"
+
+- type: article
+  year: 2021
+  authors: "Qin, X., Wormington, S., Guzman-Alvarez, A., & Wang, M.-T."
+  title: "Why does a growth mindset intervention impact achievement differently across secondary schools? Unpacking the causal mediation mechanism from a national multisite randomized experiment"
+  venue: "*Journal of Research on Educational Effectiveness, 14*(3), 617--644."
+  doi: "10.1080/19345747.2021.1894520"
+
+- type: article
+  year: 2021
+  authors: "Guzman-Alvarez, A., & Page, L. C."
+  title: "Disproportionate Burden: Estimating the Cost of FAFSA Verification for Public Colleges and Universities"
+  venue: "*Educational Evaluation and Policy Analysis, 43*(3), 545--551."
+  doi: "10.3102/01623737211001420"
+
+- type: article
+  year: 2021
+  authors: "Garcia, G., & Guzman-Alvarez, A."
+  title: "Descriptive Analysis of Graduate Enrollment Trends at Hispanic Serving Institutions (HSIs): 2005-2015"
+  venue: "*Journal of Hispanic Higher Education, 20*(2), 196--212."
+  doi: "10.1177/1538192719835681"
+
+- type: article
+  year: 2017
+  authors: "Becker, E., Easlon, E., Potter, S., Guzman-Alvarez, A., Spear, J., Facciotti, M., Igo, M., Singer, M., & Pagliarulo, C."
+  title: "The Effects of Practice-Based Training on Graduate Teaching Assistants' Classroom Practices"
+  venue: "*CBE Life Sciences Education, 16*(4), ar58."
+  doi: "10.1187/cbe.16-05-0162"
+
+- type: article
+  year: 2015
+  authors: "Allen, G., Guzman-Alvarez, A., Falk Smith, A., Gamage, A., Molinaro, M., & Larsen, D."
+  title: "Evaluating the Effectiveness of the Open-Access ChemWiki Resource as a Replacement for Traditional General Chemistry Textbooks"
+  venue: "*Chemistry Education Research and Practice, 16*(4), 939--948."
+  doi: "10.1039/C5RP00084J"
+
+- type: article
+  year: 2015
+  authors: "Allen, G., Guzman-Alvarez, A., Molinaro, M., & Larsen, D."
+  title: "Assessing the Impact and Efficacy of the Open-Access ChemWiki Textbook Project"
+  venue: "*Educause Learning Initiative Brief*, 1--8."
+
+- type: article
+  year: 2014
+  authors: "Falk Smith, A., Molinaro, M., Lee, A., & Guzman-Alvarez, A."
+  title: "Thinking with Data: Students Use Authentic Data to Form Evidence-Based Conclusions and Think like a Scientist"
+  venue: "*The Science Teacher, 81*(8), 58--63."
+
+- type: under-review
+  year: 2025
+  authors: "LiCalsi, C., Guzman-Alvarez, A., Bowdon, J., & Davis, E."
+  title: "Text4College: Impacts of two-way text message nudges on community college enrollment and persistence"
+
+- type: under-review
+  year: 2025
+  authors: "Davis, E., LiCalsi, C., Bowdon, J., & Guzman-Alvarez, A."
+  title: "Implementation of Text4College: Lessons learned from a two-way text message program to reduce summer melt among college intending high school graduates"
+
+- type: chapter
+  year: 2017
+  authors: "Dockter, D., Uvarov, C., Guzman-Alvarez, A., & Molinaro, M."
+  title: "Improving Preparation and Persistence in Undergraduate STEM: Why an Online Summer Preparatory Chemistry Course Makes Sense"
+  venue: "In *Online Approaches to Chemical Education* (pp. 7--33). American Chemical Society."
+
+- type: proceedings
+  year: 2017
+  authors: "Molinaro, M., Steinwachs, M., Li, Q., & Guzman-Alvarez, A."
+  title: "Promoting Instructor and Department Actions via Simple, Actionable Tools and Analyses"
+  venue: "In *Companion Proceedings of the 1st Learning Analytics for Curriculum and Program Quality Improvement Workshop* (PCLA@LAK '16)."

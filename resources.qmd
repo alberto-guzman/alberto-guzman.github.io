@@ -1,5 +1,6 @@
 ---
 title: "Resources"
+description: "A Quarto dissertation template and a National Academy of Education/Spencer Dissertation Fellowship application shared by Alberto Guzman-Alvarez."
 ---
 
 **Quarto Dissertation Template**
