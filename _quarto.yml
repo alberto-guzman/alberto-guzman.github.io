@@ -21,7 +21,13 @@ website:
       - icon: github
         href: https://github.com/alberto-guzman
 
+  page-footer:
+    center: "© Alberto Guzman-Alvarez"
+
 format:
   html:
-    theme: darkly
+    theme:
+      light: [cosmo, theme-light.scss, theme-rules.scss]
+      dark: [cosmo, theme-dark.scss, theme-rules.scss]
+    respect-user-color-scheme: true
     css: styles.css

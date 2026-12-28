@@ -2,6 +2,8 @@
 title: "Media"
 ---
 
+::: {.pubs}
+
 ## Op-Eds
 
 Guzman-Alvarez, A., & Page, L. (June 7, 2021). [FAFSA Verification: An Undue Burden for Students and Public Colleges](https://www.brookings.edu/articles/fafsa-verification-an-undue-burden-for-students-and-public-colleges/). *Brookings Brown Center Chalkboard*.
@@ -37,3 +39,5 @@ Guzman-Alvarez, A., & Page, L. (June 7, 2021). [FAFSA Verification: An Undue Bur
 *Community College Daily*. (September 2020). [Washington Watch: Costly FAFSA Verification Process](https://www.ccdaily.com/2020/09/costly-fafsa-verification-process/).
 
 *NASFAA Today's News*. (August 2020). [New Paper finds FAFSA Verification Costs have Outsized Impact on Public Institutions, Particularly Community Colleges](https://www.nasfaa.org/news-item/23061/).
+
+:::

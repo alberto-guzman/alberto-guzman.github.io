@@ -1,8 +1,10 @@
 ---
 title: "Alberto Guzman-Alvarez, Ph.D."
+subtitle: "Senior Research Data Scientist, American Institutes for Research"
+page-layout: full
 image: headshot.jpeg
 about:
-  template: solana
+  template: trestles
   image-shape: rounded
   image-width: 15em
   links:
@@ -22,8 +24,6 @@ about:
       href: mailto:aguzman-alvarez@air.org
 ---
 
-::: {.column-page}
-
 ## Bio
 
 I am a Senior Research Data Scientist at the [American Institutes for Research (AIR)](https://www.air.org/). I am a quantitative methodologist and education data scientist. My research focuses on developing and applying quantitative methods to evaluate the effectiveness of education policies and interventions, with expertise in causal inference, quasi-experimental design, and machine learning. I am particularly interested in college access issues affecting first-generation and historically marginalized students. My research draws from my personal experiences as a son of Mexican immigrants and a first-generation college student.
@@ -32,40 +32,42 @@ At AIR, I lead a methods project that is developing a toolkit for multilevel pro
 
 I earned my Ph.D. in Learning Sciences and Policy from the University of Pittsburgh, where I was a [National Academy of Education/Spencer Dissertation Fellow](https://naeducation.org/2021-naed-spencer-dissertation-fellows/). My dissertation received the Outstanding Dissertation Award from Division D of the American Educational Research Association. My [research](research.qmd) has been published in journals such as the *Journal of Research on Educational Effectiveness* and *Educational Evaluation and Policy Analysis*, and it has been [featured](media.qmd) by *Forbes*, *Inside Higher Ed*, and *Brookings*.
 
-***
-
 ## Education
 
-<p></p>
+::: {.degree}
+**Ph.D. in Learning Sciences and Policy -- Quantitative Methods**, 2023
 
-**Ph.D. in Learning Sciences and Policy -- Quantitative Methods** | 2023 \
-*University of Pittsburgh* | Pittsburgh, PA \
+[University of Pittsburgh | Pittsburgh, PA]{.where}
+
 Dissertation: *Deep Learning for Investigating Causal Effects with High-Dimensional Data: Analytic Tools and Applications to Educational Interventions*
+:::
 
-**M.A. in Research Methodology -- Statistics** | 2018 \
-*University of Pittsburgh* | Pittsburgh, PA
+::: {.degree}
+**M.A. in Research Methodology -- Statistics**, 2018
 
-**B.S. in Psychology** | 2013 \
-*University of California, Davis* | Davis, CA
+[University of Pittsburgh | Pittsburgh, PA]{.where}
+:::
 
-<p></p>
+::: {.degree}
+**B.S. in Psychology**, 2013
 
-***
+[University of California, Davis | Davis, CA]{.where}
+:::
 
 ## Honors and Fellowships
 
-- Outstanding Dissertation Award, American Educational Research Association (AERA) Division D | 2024
-- Outstanding PhD Dissertation Alumni Award, University of Pittsburgh School of Education | 2024
-- Ascendium Postsecondary Practitioner Fellowship | 2023
-- National Academy of Education/Spencer Dissertation Fellow | 2021--2023
-- K. Leroy Irvis Pre-Doctoral Fellow, University of Pittsburgh | 2018--2023
-- Equity & Inclusion Fellowship, Association for Public Policy Analysis & Management | 2017--2018
-- First Place Research Poster, Association for Public Policy Analysis & Management | 2018
-
-***
+::: {.honors}
+- [2024]{.yr} Outstanding Dissertation Award, American Educational Research Association (AERA) Division D
+- [2024]{.yr} Outstanding PhD Dissertation Alumni Award, University of Pittsburgh School of Education
+- [2023]{.yr} Ascendium Postsecondary Practitioner Fellowship
+- [2021--2023]{.yr} National Academy of Education/Spencer Dissertation Fellow
+- [2018--2023]{.yr} K. Leroy Irvis Pre-Doctoral Fellow, University of Pittsburgh
+- [2018]{.yr} First Place Research Poster, Association for Public Policy Analysis & Management
+- [2017--2018]{.yr} Equity & Inclusion Fellowship, Association for Public Policy Analysis & Management
+:::
 
 ## Research Interests
 
-Higher Education | College Access and Success | Financial Aid | Education Data Science | Causal Inference | Quantitative Policy Analysis | Equity and Social Justice
-
+::: {.tags}
+[Higher Education]{.tag} [College Access and Success]{.tag} [Financial Aid]{.tag} [Education Data Science]{.tag} [Causal Inference]{.tag} [Quantitative Policy Analysis]{.tag} [Equity and Social Justice]{.tag}
 :::
