@@ -1,25 +1,27 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "spencer_*.pdf"
+    - "Alberto_Guzman-Alvarez_CV.pdf"
 
 website:
   title: "Alberto Guzman-Alvarez, Ph.D."
   navbar:
     background: primary
     left:
-      - href: https://github.com/alberto-guzman/alberto-guzman.github.io/blob/master/Alberto%20Guzman-Alvarez%20CV%200323.pdf
+      - research.qmd
+      - media.qmd
+      - resources.qmd
+      - href: Alberto_Guzman-Alvarez_CV.pdf
         text: CV
+    right:
       - icon: linkedin
         href: https://www.linkedin.com/in/alberto-guzman-alvarez-ph-d-99239a5a/
       - icon: github
         href: https://github.com/alberto-guzman
-      - resources.qmd
-
-
 
 format:
   html:
     theme: darkly
     css: styles.css
-
-    
